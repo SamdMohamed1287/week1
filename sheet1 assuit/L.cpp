@@ -1,0 +1,19 @@
+#include <iostream>
+using namespace std;
+int main()
+{
+    string F1,S1;
+    string F2,S2;
+    // f first name || s second name
+    cin>>F1>>S1>>F2>>S2;
+    if(S1==S2)
+    {
+        cout<<"ARE Brothers\n";
+    }
+    else
+    {
+        cout<< "NOT\n";
+    }
+
+    return 0;
+}
